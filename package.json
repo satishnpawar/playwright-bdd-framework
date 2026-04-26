@@ -1,0 +1,22 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "1.0.0",
+  "description": "Playwright BDD Test Automation Framework (SpecFlow-style) with Page Object Model",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:report": "cucumber-js && node utils/generateReport.js",
+    "test:tags": "cucumber-js --tags",
+    "lint": "eslint . --ext .js"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.42.1",
+    "playwright": "^1.42.1",
+    "multiple-cucumber-html-reporter": "^3.6.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
